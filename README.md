@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e/kimak010204/solana-bars-sprint-20261217/rank.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-free-solana-e325f39e)
 [![reward](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e/kimak010204/solana-bars-sprint-20261217/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-free-solana-e325f39e)
 
-Full-basket hourly bot: momentum/pullback score tilts, regime gate scales exposure from 15% cash-heavy to 97% invested, 8-bar rebalances, wide disaster stop.
+Buys the deepest 7-hour washouts across the Solana basket at up to 24% weight each, tops up once on a second washout, harvests bounces at +3.4%, cuts losers at -6%, and probes momentum when idle.
 
 ## Run it
 
